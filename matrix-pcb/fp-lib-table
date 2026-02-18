@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Seeed Studio XIAO Series Library")(type "KiCad")(uri "${KIPRJMOD}/lib/seeed-xiao/Seeed Studio XIAO Series Library")(options "")(descr ""))
+  (lib (name "sk6805-ec14")(type "KiCad")(uri "${KIPRJMOD}/lib/sk6805-ec14")(options "")(descr ""))
+)
